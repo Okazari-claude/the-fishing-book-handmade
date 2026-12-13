@@ -15,4 +15,4 @@ Template: [`_templates/how-to.md`](../_templates/how-to.md)
 
 ## Pages
 
-_No pages yet._
+- [How to create an isometric tileset](create-an-isometric-tileset.md)
