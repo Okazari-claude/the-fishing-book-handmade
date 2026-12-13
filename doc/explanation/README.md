@@ -1,17 +1,17 @@
-# Explications
+# Explanation
 
-Des textes pour comprendre : contexte, choix de conception, alternatives envisagées.
+Texts to build understanding: context, design choices, alternatives considered.
 
-**À faire**
-- Répondre à un « pourquoi » bien délimité.
-- Relier les sujets entre eux et comparer les options.
+**Do**
+- Answer a well-bounded "why".
+- Connect topics and compare options.
 
-**À éviter**
-- Les étapes à suivre (voir [Guides pratiques](../how-to/README.md)).
-- Les listes techniques détaillées (voir [Référence](../reference/README.md)).
+**Don't**
+- Give steps to follow (see [How-to guides](../how-to/README.md)).
+- Give detailed technical listings (see [Reference](../reference/README.md)).
 
-Modèle : [`_templates/explanation.md`](../_templates/explanation.md)
+Template: [`_templates/explanation.md`](../_templates/explanation.md)
 
 ## Pages
 
-_Aucune page pour le moment._
+_No pages yet._

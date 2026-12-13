@@ -1,18 +1,18 @@
-# Tutoriels
+# Tutorials
 
-Des leçons pour apprendre en faisant. Le lecteur débute et doit réussir quelque chose de concret.
+Lessons to learn by doing. The reader is a beginner and must achieve something concrete.
 
-**À faire**
-- Annoncer le résultat visé dès le début.
-- Donner des étapes courtes, chacune avec un résultat visible.
-- Vérifier que le parcours fonctionne du début à la fin.
+**Do**
+- State the intended result from the start.
+- Give short steps, each with a visible result.
+- Check that the path works from start to finish.
 
-**À éviter**
-- Les longues explications (faire un lien vers [Explications](../explanation/README.md)).
-- Les choix et les variantes : un seul chemin.
+**Don't**
+- Give long explanations (link to [Explanation](../explanation/README.md) instead).
+- Offer choices or variants: there is a single path.
 
-Modèle : [`_templates/tutorial.md`](../_templates/tutorial.md)
+Template: [`_templates/tutorial.md`](../_templates/tutorial.md)
 
 ## Pages
 
-_Aucune page pour le moment._
+_No pages yet._

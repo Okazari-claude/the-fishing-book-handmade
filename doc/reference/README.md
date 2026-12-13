@@ -1,17 +1,17 @@
-# Référence
+# Reference
 
-Une description exacte du projet, faite pour être consultée : scènes, scripts, données, réglages.
+An accurate description of the project, made to be consulted: scenes, scripts, data, settings.
 
-**À faire**
-- Suivre la structure du projet.
-- Garder le même format d'une page à l'autre.
-- Illustrer par de courts exemples.
+**Do**
+- Follow the structure of the project.
+- Keep the same format from one page to the next.
+- Illustrate with short examples.
 
-**À éviter**
-- Les instructions, les avis et les recommandations.
+**Don't**
+- Give instructions, opinions or recommendations.
 
-Modèle : [`_templates/reference.md`](../_templates/reference.md)
+Template: [`_templates/reference.md`](../_templates/reference.md)
 
 ## Pages
 
-_Aucune page pour le moment._
+_No pages yet._

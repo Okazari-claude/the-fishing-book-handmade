@@ -1,19 +1,19 @@
-# À propos de …
+# About …
 
-La question à laquelle cette page répond : pourquoi … ?
+The question this page answers: why … ?
 
-## Contexte
-
-…
-
-## Choix retenu et raisons
+## Context
 
 …
 
-## Alternatives envisagées
+## Choice made and reasons
 
 …
 
-## Voir aussi
+## Alternatives considered
 
-- [Lien](…)
+…
+
+## See also
+
+- [Link](…)

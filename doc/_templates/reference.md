@@ -1,26 +1,26 @@
-# Nom de l'élément
+# Element name
 
-Description en une phrase.
+One-sentence description.
 
-**Emplacement :** `res://…`
+**Location:** `res://…`
 
-## Propriétés
+## Properties
 
-| Nom | Type | Défaut | Description |
+| Name | Type | Default | Description |
 |---|---|---|---|
 | … | … | … | … |
 
-## Signaux et méthodes
+## Signals and methods
 
 | Signature | Description |
 |---|---|
 | `…` | … |
 
-## Exemple
+## Example
 
 ```gdscript
 ```
 
-## Voir aussi
+## See also
 
-- [Lien](…)
+- [Link](…)

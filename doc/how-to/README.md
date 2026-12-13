@@ -1,18 +1,18 @@
-# Guides pratiques
+# How-to guides
 
-Des marches à suivre pour résoudre un problème précis. Le lecteur sait déjà se débrouiller.
+Directions to solve a precise problem. The reader already knows their way around.
 
-**À faire**
-- Titrer par le but : « Comment ajouter… ».
-- Aller droit aux étapes, dans un ordre logique.
-- Prévoir les variantes réalistes.
+**Do**
+- Title by the goal: "How to add…".
+- Go straight to the steps, in a logical order.
+- Cover realistic variations.
 
-**À éviter**
-- Enseigner ou expliquer en cours de route.
-- Lister toutes les options (faire un lien vers la [Référence](../reference/README.md)).
+**Don't**
+- Teach or explain along the way.
+- List every option (link to the [Reference](../reference/README.md) instead).
 
-Modèle : [`_templates/how-to.md`](../_templates/how-to.md)
+Template: [`_templates/how-to.md`](../_templates/how-to.md)
 
 ## Pages
 
-_Aucune page pour le moment._
+_No pages yet._

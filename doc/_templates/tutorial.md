@@ -1,27 +1,27 @@
-# Titre : ce que l'on va réaliser
+# Title: what we are going to build
 
-Dans ce tutoriel, nous allons … À la fin, vous aurez …
+In this tutorial, we will … By the end, you will have …
 
-## Avant de commencer
+## Before you start
 
 - …
 
-## Étape 1 — …
+## Step 1 — …
 
-Action à faire.
+Action to take.
 
-Résultat attendu : …
+Expected result: …
 
-## Étape 2 — …
+## Step 2 — …
 
-Action à faire.
+Action to take.
 
-Résultat attendu : …
+Expected result: …
 
-## Ce que vous avez réalisé
+## What you have built
 
 …
 
-## Pour aller plus loin
+## Going further
 
-- [Lien](…)
+- [Link](…)

@@ -1,32 +1,32 @@
-# Documentation de The Fishing Book Handmade
+# The Fishing Book Handmade documentation
 
-Cette documentation suit la méthode [Diátaxis](https://diataxis.fr/), qui sépare quatre types de contenu selon le besoin du lecteur.
+This documentation follows the [Diátaxis](https://diataxis.fr/) method, which separates four types of content according to the reader's need.
 
-| Section | Le lecteur veut… | La page… |
+| Section | The reader wants to… | The page… |
 |---|---|---|
-| [Tutoriels](tutorials/README.md) | apprendre | le guide pas à pas dans une première réussite |
-| [Guides pratiques](how-to/README.md) | accomplir une tâche | donne les étapes vers un but précis |
-| [Référence](reference/README.md) | vérifier une information | décrit les faits, sans les commenter |
-| [Explications](explanation/README.md) | comprendre | donne le contexte et les raisons |
+| [Tutorials](tutorials/README.md) | learn | guides them step by step to a first success |
+| [How-to guides](how-to/README.md) | get a task done | gives the steps to a precise goal |
+| [Reference](reference/README.md) | check a piece of information | states the facts without commenting on them |
+| [Explanation](explanation/README.md) | understand | gives the context and the reasons |
 
-## Où ranger une page ?
+## Where does a page go?
 
-Deux questions suffisent (la « boussole » Diátaxis) :
+Two questions are enough (the Diátaxis "compass"):
 
-| Le contenu guide… | et sert… | c'est donc… |
+| If the content informs… | and serves… | it is… |
 |---|---|---|
-| l'action | l'apprentissage | un tutoriel |
-| l'action | le travail | un guide pratique |
-| la connaissance | le travail | une page de référence |
-| la connaissance | l'apprentissage | une explication |
+| action | learning | a tutorial |
+| action | work | a how-to guide |
+| knowledge | work | a reference page |
+| knowledge | learning | an explanation |
 
-Une page qui répond à deux cases se découpe en deux pages, reliées par un lien.
+A page that falls into two of these is split into two pages, linked to each other.
 
-## Ajouter une page
+## Adding a page
 
-1. Choisir la section avec la boussole.
-2. Copier le modèle correspondant depuis [`_templates/`](_templates/) dans le dossier de la section.
-3. Nommer le fichier en minuscules avec des tirets : `ajouter-un-poisson.md`.
-4. Ajouter un lien vers la page dans le `README.md` de la section.
+1. Choose the section with the compass.
+2. Copy the matching template from [`_templates/`](_templates/) into the section folder.
+3. Name the file in lowercase with hyphens: `add-a-fish.md`.
+4. Add a link to the page in the section's `README.md`.
 
-> Le fichier `.gdignore` empêche Godot d'importer le contenu de ce dossier.
+> The `.gdignore` file stops Godot from importing the contents of this folder.
