@@ -6,6 +6,9 @@ Godot 4.8 project (GL Compatibility renderer).
 
 Write everything in the repository in English: code, comments, documentation and commit messages.
 
+Use only noun phrases: no conjugated verbs in comments, documentation or commit
+messages.
+
 ## Documentation
 
 The documentation lives in `doc/` and follows Diátaxis.
