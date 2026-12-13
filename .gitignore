@@ -1,0 +1,5 @@
+# Editeur Godot local
+/godot/
+
+# Cache Godot
+.godot/
