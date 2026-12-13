@@ -14,4 +14,4 @@ Template: [`_templates/explanation.md`](../_templates/explanation.md)
 
 ## Pages
 
-_No pages yet._
+- [About the isometric tileset](isometric-tileset.md)
