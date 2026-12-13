@@ -4,10 +4,17 @@ Godot 4.8 project (GL Compatibility renderer).
 
 ## Language
 
-Write everything in the repository in English: code, comments, documentation and commit messages.
+Write everything in the repository in English: code, documentation and commit messages.
 
-Use only noun phrases: no conjugated verbs in comments, documentation or commit
-messages.
+## Code
+
+No code comments.
+
+## Replies
+
+In replies to the user, use only noun phrases, without conjugated verbs, and never the
+first person. These rules do not apply to the repository: code, documentation and
+commit messages.
 
 ## Documentation
 
