@@ -3,8 +3,8 @@
 This guide shows how to draw isometric tiles and set them up as a `TileSet` in
 Godot 4.8 when you need to paint an isometric map.
 
-The sizes below (64×32 px ground tiles, 64×64 px blocks) are examples, not a
-project convention.
+Project sizes (64×32 px ground tiles, 64×64 px blocks): see the
+[tileset reference](../reference/tilesets.md).
 
 ## Prerequisites
 
