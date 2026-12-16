@@ -1,0 +1,26 @@
+[gd_scene format=4 uid="uid://dtoysm7a0w7dg"]
+
+[ext_resource type="Texture2D" uid="uid://bsogxx5j56fh7" path="res://assets/tilesets/ground-block-Sheet.png" id="1_elqb8"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_elqb8"]
+texture = ExtResource("1_elqb8")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/next_alternative_id = 2
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_qnwvq"]
+tile_shape = 1
+tile_layout = 5
+tile_size = Vector2i(32, 16)
+sources/0 = SubResource("TileSetAtlasSource_elqb8")
+
+[node name="Main" type="Node2D" unique_id=2094710215]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1373557386]
+tile_map_data = PackedByteArray("AAD//wAAAAABAAAAAAD+/wAAAAABAAAAAAD+////AAABAAAAAAD9////AAABAAAAAAD9//7/AAABAAAAAAD8//7/AAABAAAAAAD8//3/AAABAAAAAAD9//3/AAAAAAEAAAD+//3/AAAAAAEAAAD///3/AAAAAAEAAAD///7/AAAAAAEAAAD+//7/AAAAAAEAAAAAAP7/AAAAAAEAAAABAP7/AAAAAAEAAAABAP//AAAAAAEAAAABAAAAAAAAAAEAAAAAAP//AAAAAAEAAAD/////AAAAAAEAAAAAAAAAAAAAAAEAAAAAAAEAAAABAAAAAAD//wEAAAABAAAAAAD+/wEAAAABAAAAAAD9/wAAAAABAAAAAAD8////AAABAAAAAAD9/wEAAAABAAAAAAD8/wEAAAABAAAAAAD8/wAAAAABAAAAAAAAAP3/AAAAAAEAAAD//wIAAAABAAAAAAD+/wIAAAABAAAAAAD9/wIAAAABAAAAAAD7/wAAAAABAAAAAAD7////AAABAAAAAAD7//7/AAABAAAAAAD9//z/AAAAAAEAAAD+//z/AAAAAAEAAAD///z/AAAAAAEAAAA=")
+tile_set = SubResource("TileSet_qnwvq")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=12423108]

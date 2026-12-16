@@ -3,7 +3,7 @@
 This guide shows how to draw isometric tiles and set them up as a `TileSet` in
 Godot 4.8 when you need to paint an isometric map.
 
-Project sizes (64×32 px ground tiles, 64×64 px blocks): see the
+Project sizes (32×16 px ground diamond, 32×32 px images): see the
 [tileset reference](../reference/tilesets.md).
 
 ## Prerequisites
@@ -15,12 +15,12 @@ Project sizes (64×32 px ground tiles, 64×64 px blocks): see the
 
 ### Draw the tiles
 
-1. Draw each ground tile as a diamond with a 2:1 ratio, for example 64×32 px.
+1. Draw each ground tile as a diamond with a 2:1 ratio, for example 32×16 px.
    In pixel art, draw the edges by moving 2 px across for every 1 px down.
 2. For raised tiles (blocks, rocks, piers), keep the same width and add height,
-   for example 64×64 px, with the base diamond at the **bottom** of the image.
-3. Lay the tiles out on a regular grid in a transparent PNG. Use one image per
-   tile height.
+   for example 32×32 px, with the base diamond at the **bottom** of the image.
+3. Lay the tiles out on a regular grid in a transparent PNG. Images of the
+   same region size can share one sheet.
 
 ### Set up the TileSet
 
@@ -28,13 +28,13 @@ Project sizes (64×32 px ground tiles, 64×64 px blocks): see the
 5. In the Inspector, set **Tile Set** to a new `TileSet`, then set:
    - **Tile Shape**: `Isometric`
    - **Tile Layout**: `Diamond Down`
-   - **Tile Size**: `64 × 32`, the size of the ground diamond, not of the image
+   - **Tile Size**: `32 × 16`, the size of the ground diamond, not of the image
 6. Open the **TileSet** panel at the bottom of the editor, drag the PNG into it
    and accept the automatic creation of tiles. Set the tile size before this
    step.
 7. If the image holds raised tiles:
-   1. Set **Texture Region Size** on the atlas source to `64 × 64`.
-   2. Select the tiles and set **Texture Origin** to `(0, 16)`, so that the
+   1. Set **Texture Region Size** on the atlas source to `32 × 32`.
+   2. Select the tiles and set **Texture Origin** to `(0, 8)`, so that the
       texture moves up and its base sits on the grid cell.
 8. Paint the map from the **TileMap** panel.
 
