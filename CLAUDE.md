@@ -12,8 +12,8 @@ No code comments.
 
 ## Replies
 
-In replies to the user, use only noun phrases, without conjugated verbs, and never the
-first person. These rules do not apply to the repository: code, documentation and
+In replies to the user, never use the first person: replace any first-person sentence
+with a noun phrase. This rule does not apply to the repository: code, documentation and
 commit messages.
 
 ## Documentation
