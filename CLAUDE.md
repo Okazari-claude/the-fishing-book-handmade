@@ -10,6 +10,10 @@ Write everything in the repository in English: code, documentation and commit me
 
 No code comments.
 
+## Art
+
+Never produce pixel art or sprites unless explicitly asked to.
+
 ## Replies
 
 In replies to the user, never use the first person: replace any first-person sentence
