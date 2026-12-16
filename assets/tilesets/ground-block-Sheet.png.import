@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yqqwxl5b7qdw"
-path="res://.godot/imported/ground.png-ca35d9e8cbb50873b4c39eaedb60a669.ctex"
+uid="uid://bsogxx5j56fh7"
+path="res://.godot/imported/ground-block-Sheet.png-e854641b06d32ebb3dc9dfbaadd87adb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tilesets/ground.png"
-dest_files=["res://.godot/imported/ground.png-ca35d9e8cbb50873b4c39eaedb60a669.ctex"]
+source_file="res://assets/tilesets/ground-block-Sheet.png"
+dest_files=["res://.godot/imported/ground-block-Sheet.png-e854641b06d32ebb3dc9dfbaadd87adb.ctex"]
 
 [params]
 
